@@ -1394,14 +1394,16 @@ body {
   background: linear-gradient(135deg, rgba(10, 22, 25, 0.92) 0%, rgba(14, 28, 20, 0.88) 100%);
   border: 1px solid rgba(16, 185, 129, 0.38);
   border-radius: var(--radius-xl);
-  padding: 46px;
+  padding: 36px 46px 44px;
   box-shadow: var(--shadow-card), 0 0 60px -15px rgba(16, 185, 129, 0.25);
 }
 
 .flagship-badge {
-  position: absolute;
-  top: 24px;
-  right: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  margin-bottom: 18px;
   background: rgba(16, 185, 129, 0.15);
   border: 1px solid rgba(16, 185, 129, 0.4);
   color: var(--kisan-wheat);
