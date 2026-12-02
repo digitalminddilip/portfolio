@@ -330,14 +330,56 @@
       color: var(--text);
     }
 
-    @media (max-width: 760px) {
+    @media (max-width: 900px) {
       .page {
         grid-template-columns: 1fr;
         min-height: auto;
       }
       .sidebar,
       .main-content {
-        padding: 28px 22px;
+        padding: 30px 24px;
+      }
+      .contact-item a.contact-email {
+        white-space: normal;
+        overflow-wrap: anywhere;
+        font-size: 0.86rem;
+      }
+      .contact-item a {
+        overflow-wrap: anywhere;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 14px 10px;
+      }
+      .resume-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .action-group {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+      .action-group .btn-primary {
+        grid-column: span 2;
+      }
+      .btn-action {
+        justify-content: center;
+        padding: 10px 12px;
+        font-size: 0.84rem;
+      }
+      .sidebar,
+      .main-content {
+        padding: 24px 18px;
+      }
+      .candidate-name {
+        font-size: 1.48rem;
+      }
+      .exp-meta {
+        font-size: 0.84rem;
+        line-height: 1.45;
       }
     }
 
