@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
       '#f59e0b', // Amber / Gold
       '#fbbf24', // Warm Flame
       '#f97316', // Orange Fire
-      '#10b981', // CleanConnect Emerald
+      '#10b981', // EcoTrack AI Emerald
       '#06b6d4', // Cyber Cyan
       '#ef4444'  // Deep Ember
     ];
@@ -172,7 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let isSpeaking = false;
   let speechUtterance = null;
 
-  const executiveSpeechText = "Namaste! I am Dilip Kumar Sharma, AI Systems Developer and Full-Stack Architect from Gorakhpur, Uttar Pradesh. Currently pursuing BCA at ITM GIDA Gorakhpur, I engineer production-grade civic intelligence platforms like CleanConnect AI, featuring Google Gemini Vision, automated SSIM verification, and zero-cost cloud microservices. Welcome to my official executive space.";
+  const executiveSpeechText = "Namaste! I am Dilip Kumar Sharma, AI Systems Developer and Full-Stack Architect from Gorakhpur, Uttar Pradesh. Currently pursuing BCA at ITM GIDA Gorakhpur, I engineer production-grade civic intelligence platforms like EcoTrack AI, featuring Google Gemini Vision, automated SSIM verification, and zero-cost cloud microservices. Welcome to my official executive space.";
 
   function getBestVoice(accent) {
     if (!('speechSynthesis' in window)) return null;
@@ -278,7 +278,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typewriterEl) {
     const phrases = [
       "AI Systems Architect & CivicTech Pioneer",
-      "Lead Architect — CleanConnect AI (EcoTrack)",
+      "Lead Architect — EcoTrack AI",
       "FastAPI Microservices & Multimodal Vision",
       "BCA Scholar @ ITM GIDA, Gorakhpur",
       "Zero-Cost Cloud Architect ($0 Vercel & Render)"
