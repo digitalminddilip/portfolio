@@ -36,7 +36,7 @@ Experience the live interactive portfolio hosted on GitHub Pages:
 - **📱 Fully Responsive:** Adaptive layout crafted for desktop, tablets, and smartphones.
 - **🧠 Featured Flagship Projects:**
   - **CleanConnect AI (EcoTrack):** Next-Gen AI-Powered Civic Cleanliness & Municipal Waste Intelligence Platform compliant with IEEE Std 830-1998. Features Google Gemini Vision multimodal triage, OpenCV/SSIM 75%+ before-and-after proof verification gate, asynchronous FastAPI microservices, Smart Hybrid OTP via Resend API (Port 443), and zero-cost ($0) cloud deployment across Vercel & Render.
-    - 🌐 **Live Web Application:** [https://ecotrackaipwd-frontend.vercel.app/](https://ecotrackaipwd-frontend.vercel.app/)
+    - 🌐 **Live Web Application:** [https://ecotrackaipwd-frontend.vercel.app/](https://ecotrackaipwd.vercel.app/)
     - 🐙 **Project Repository:** [digitalminddilip/ecotrackaipwd](https://github.com/digitalminddilip/ecotrackaipwd)
     - ⚡ **Interactive API Docs:** [ecotrackaipwd-1.onrender.com/docs](https://ecotrackaipwd-1.onrender.com/docs)
   - **Smart Campus Energy:** IoT energy telemetry architecture with rule-based recommendations for campus sustainability and peak load reduction.
