@@ -104,7 +104,7 @@
     /* Left Sidebar */
     .sidebar {
       background: var(--sidebar-bg);
-      padding: 36px 26px 32px;
+      padding: 36px 22px 32px;
       color: var(--ink);
       display: flex;
       flex-direction: column;
@@ -154,8 +154,8 @@
     .contact-item {
       display: flex;
       align-items: center;
-      gap: 10px;
-      font-size: 0.8rem;
+      gap: 9px;
+      font-size: 0.79rem;
       line-height: 1.35;
       color: var(--ink);
     }
@@ -163,7 +163,11 @@
     .contact-item a {
       color: var(--ink);
       text-decoration: none;
-      word-break: break-word;
+    }
+
+    .contact-item a.contact-email {
+      font-size: 0.72rem;
+      white-space: nowrap;
     }
 
     .contact-item a:hover {
@@ -391,7 +395,7 @@
           <span class="contact-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
           </span>
-          <a href="mailto:digitalminddilip0906@gmail.com">digitalminddilip0906@gmail.com</a>
+          <a href="mailto:digitalminddilip0906@gmail.com" class="contact-email">digitalminddilip0906@gmail.com</a>
         </li>
         <li class="contact-item">
           <span class="contact-icon" aria-hidden="true">
@@ -477,8 +481,8 @@
         <article class="exp-item">
           <h3 class="exp-title">Lead Architect &amp; Developer — CleanConnect AI (EcoTrack)</h3>
           <div class="exp-meta">
-            Civic Waste Intelligence Platform (IEEE Std 830-1998) &nbsp;/&nbsp; 2025 – Present &nbsp;&bull;&nbsp;
-            <a href="https://ecotrackaipwd-frontend.vercel.app/" target="_blank" rel="noopener">Live Platform</a> &bull;
+            Civic Waste Intelligence (IEEE 830) &nbsp;/&nbsp; 2025 – Present &nbsp;&bull;&nbsp;
+            <a href="https://ecotrackaipwd-frontend.vercel.app/" target="_blank" rel="noopener">Live Demo</a> &bull;
             <a href="https://github.com/digitalminddilip/ecotrackaipwd" target="_blank" rel="noopener">GitHub</a>
           </div>
           <ul class="exp-bullets">
